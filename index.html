@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matrícula de cursos do Instituto Federal de Goiás">
+    <title>Matrícula | IFG</title>
+    <link rel="stylesheet" href="./edu/static/edu/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#" aria-label="Página inicial do IFG">
+            <span class="brand__mark">IFG</span>
+            <span class="brand__name">
+                Instituto Federal<br>
+                <strong>de Goiás</strong>
+            </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#matricula">Matrícula</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero__content">
+                <span class="eyebrow">Educação pública e de qualidade</span>
+                <h1>Construa o seu futuro com o IFG</h1>
+                <p>
+                    Faça sua matrícula, escolha o curso que combina com seus sonhos
+                    e comece uma nova etapa da sua trajetória.
+                </p>
+                <a class="hero__button" href="#matricula">Fazer matrícula</a>
+            </div>
+
+            <div class="hero__art" aria-hidden="true">
+                <span class="hero__circle hero__circle--one"></span>
+                <span class="hero__circle hero__circle--two"></span>
+                <div class="hero__card">
+                    <span>IFG</span>
+                    <strong>Conhecimento<br>que transforma</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="matricula" id="matricula">
+            <div class="matricula__intro">
+                <span class="eyebrow eyebrow--dark">Matrícula online</span>
+                <h2>Vamos começar?</h2>
+                <p>
+                    Preencha seus dados abaixo. Em breve, nossa equipe entrará em
+                    contato com as próximas etapas.
+                </p>
+
+                <ul class="benefits">
+                    <li>Processo rápido e simples</li>
+                    <li>Atendimento presencial quando necessário</li>
+                    <li>Informações protegidas</li>
+                </ul>
+            </div>
+
+            <form class="form" id="matricula-form">
+                <div class="form__heading">
+                    <h3>Dados da matrícula</h3>
+                    <p>Todos os campos são obrigatórios.</p>
+                </div>
+
+                <div class="form__group">
+                    <label for="nome">Nome completo</label>
+                    <input
+                        id="nome"
+                        name="nome"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="Digite seu nome completo"
+                        required
+                    >
+                </div>
+
+                <div class="form__group">
+                    <label for="curso">Curso desejado</label>
+                    <select id="curso" name="curso" required>
+                        <option value="" selected disabled>Selecione um curso</option>
+                        <option value="informatica">Técnico em Informática</option>
+                        <option value="administracao">Técnico em Administração</option>
+                        <option value="agropecuaria">Técnico em Agropecuária</option>
+                        <option value="meio-ambiente">Técnico em Meio Ambiente</option>
+                    </select>
+                </div>
+
+                <div class="form__group">
+                    <label for="email">E-mail</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="voce@exemplo.com"
+                        required
+                    >
+                </div>
+
+                <button type="submit">Enviar matrícula</button>
+                <p class="form__status" id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <p>Instituto Federal de Goiás — Educação que transforma vidas.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById('matricula-form');
+        const status = document.getElementById('form-status');
+
+        form.addEventListener('submit', (event) => {
+            event.preventDefault();
+            status.textContent = 'Matrícula enviada com sucesso! Em breve entraremos em contato.';
+            form.reset();
+        });
+    </script>
+</body>
+</html>
