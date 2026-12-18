@@ -1,6 +1,6 @@
 # Manual Django — projeto de estudo `academico`
 
-Projeto Django de estudo construído acompanhando o curso **Desenvolvimento Web com Python e Framework Django** (MOOC do IF Goiano), com as adaptações necessárias para rodar no ambiente atual: **VS Code** em vez de PyCharm, **Django 5.1** em ambiente virtual próprio e **SQLite** nesta etapa.
+Projeto Django de estudo construído acompanhando o curso **Desenvolvimento Web com Python e Framework Django** (MOOC do IF Goiano), com as adaptações necessárias para rodar no ambiente atual: **VS Code** em vez de PyCharm, **Django 5.2 LTS** em ambiente virtual próprio e **SQLite** nesta etapa.
 
 A ideia do repositório é guardar, junto do código, o caminho percorrido: cada módulo do curso vira código funcionando aqui — rota, template, model, Admin e formulário — para servir de referência consultável nos próximos projetos (inclusive na ponte com o SUAP, que também é Django).
 
@@ -38,7 +38,7 @@ Pré-requisitos: Python 3.12 e Git. No terminal, dentro da pasta do projeto:
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install "Django==5.1.*"
+pip install -r requirements.txt
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
@@ -56,7 +56,7 @@ Depois abra:
 | No curso | Neste projeto | Por quê |
 |---|---|---|
 | PyCharm | VS Code (terminal integrado) | Ambiente de trabalho atual |
-| Django 3.2.7 | Django 5.1 | A versão do curso não roda no Python 3.12 (`ModuleNotFoundError: distutils`) |
+| Django 3.2.7 | Django 5.2 LTS | A versão do curso não roda no Python 3.12 (`ModuleNotFoundError: distutils`) |
 | PostgreSQL desde o início | SQLite nesta etapa | Avançar nos módulos sem travar na instalação do banco; a troca para PostgreSQL entra quando o curso pedir |
 
 ## Status

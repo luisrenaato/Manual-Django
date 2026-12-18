@@ -21,5 +21,5 @@ from edu.views import view_mensagem
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('edu/', view_mensagem),
+    path('edu/', view_mensagem, name='matricula'),
 ]

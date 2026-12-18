@@ -1,4 +1,4 @@
-﻿* {
+* {
     box-sizing: border-box;
 }
 
@@ -372,4 +372,52 @@ footer p {
     .form {
         padding: 24px 20px;
     }
+}
+
+/* Página Django /edu/ (template edu/index.html) */
+.page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 40px 20px;
+}
+
+.card {
+    width: min(560px, 100%);
+    display: grid;
+    gap: 20px;
+}
+
+.card__header h1 {
+    margin: 12px 0 8px;
+    color: var(--green-dark);
+}
+
+.card__header p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    color: var(--green-dark);
+    background: var(--green-light);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.form__error {
+    color: #b3261e;
+    font-size: 0.9rem;
+    font-weight: 650;
+}
+
+.form__error ul {
+    margin: 0;
+    padding-left: 18px;
 }

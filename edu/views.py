@@ -1,9 +1,16 @@
-﻿from django.shortcuts import render, redirect
+from django.contrib import messages
+from django.shortcuts import redirect, render
+
 from .forms import MatriculaForm
 
+
 def view_mensagem(request):
-    form = MatriculaForm(request.POST or None)
-    if form.is_valid():
-        form.save()
-        return redirect('/edu/')
+    if request.method == 'POST':
+        form = MatriculaForm(request.POST)
+        if form.is_valid():
+            form.save()
+            messages.success(request, 'Matrícula salva com sucesso!')
+            return redirect('matricula')
+    else:
+        form = MatriculaForm()
     return render(request, 'edu/index.html', {'form': form})
