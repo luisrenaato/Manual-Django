@@ -4,6 +4,8 @@ Projeto Django de estudo construído acompanhando o curso **Desenvolvimento Web 
 
 A ideia do repositório é guardar, junto do código, o caminho percorrido: cada módulo do curso vira código funcionando aqui — rota, template, model, Admin e formulário — para servir de referência consultável nos próximos projetos (inclusive na ponte com o SUAP, que também é Django).
 
+![Formulário de matrícula em /edu/, servido pelo Django](formulario.png)
+
 ## O que já funciona
 
 - **Rota `/edu/`** — página de matrícula servida pela view `view_mensagem`, com template e CSS próprios (`edu/templates/edu/` e `edu/static/edu/`).
